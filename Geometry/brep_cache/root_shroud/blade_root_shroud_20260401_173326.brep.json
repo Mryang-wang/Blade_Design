@@ -1,0 +1,70 @@
+{
+  "w_top": 28.0,
+  "w_shoulder": 32.0,
+  "w_neck": 18.0,
+  "w_base": 32.0,
+  "h_base_top": 16.0,
+  "h_neck_len": 19.0,
+  "h_shoulder_top_r": 49.3,
+  "h_shoulder_top_l": 40.0,
+  "h_total_r": 56.35,
+  "h_total_l": 53.56,
+  "chamfer_size": 6.3,
+  "r_fillet": 2.0,
+  "install_angle": 26.0,
+  "root_radius": 433.7,
+  "blade_count": 60.0,
+  "center_distance": 40.0,
+  "has_shroud": true,
+  "shroud_width": 32.0,
+  "shroud_top_height": 207.3,
+  "shroud_height_r": 198.93,
+  "shroud_height_l": 193.66,
+  "_pipeline": "root_production_shell_with_structured_support",
+  "_structured": {
+    "name": "root_support_model",
+    "face_count": 12,
+    "edge_count": 24,
+    "support_face_roles": [
+      "root.base",
+      "root.interface",
+      "shroud.cap",
+      "shroud.interface"
+    ],
+    "feature_curve_ids": [
+      "edge.root.base.left",
+      "edge.root.base.right",
+      "edge.root.base.xmax",
+      "edge.root.base.xmin",
+      "edge.root.interface.left",
+      "edge.root.interface.right",
+      "edge.root.interface.xmax",
+      "edge.root.interface.xmin",
+      "edge.root.skin.xmax.left",
+      "edge.root.skin.xmax.right",
+      "edge.root.skin.xmin.left",
+      "edge.root.skin.xmin.right",
+      "edge.shroud.cap.left",
+      "edge.shroud.cap.right",
+      "edge.shroud.cap.xmax",
+      "edge.shroud.cap.xmin",
+      "edge.shroud.interface.left",
+      "edge.shroud.interface.right",
+      "edge.shroud.interface.xmax",
+      "edge.shroud.interface.xmin",
+      "edge.shroud.skin.xmax.left",
+      "edge.shroud.skin.xmax.right",
+      "edge.shroud.skin.xmin.left",
+      "edge.shroud.skin.xmin.right"
+    ],
+    "metadata": {
+      "install_angle": 26.0,
+      "root_radius": 433.7,
+      "translation_offset": 32.19627858294622,
+      "x_bounds": [
+        -47.80372141705378,
+        112.19627858294622
+      ]
+    }
+  }
+}

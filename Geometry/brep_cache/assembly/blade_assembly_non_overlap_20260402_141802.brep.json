@@ -1,0 +1,39 @@
+{
+  "transition_type": "surface_blend_trim_only",
+  "radius": 1.0,
+  "tolerance": 0.0001,
+  "meta": {
+    "pipeline": "surface_blend_trim_only_sequential",
+    "shape_kind": "open_shell_compound",
+    "radius": 1.0,
+    "tolerance": 0.0001,
+    "use_energy_patch": true,
+    "energy_guides_only_mode": true,
+    "arc_guide_patch_mode": true,
+    "interface_count": 2,
+    "interfaces": [
+      {
+        "interface_id": "IF-01",
+        "label": "Root",
+        "segment_count": 0,
+        "segments": [],
+        "trim_direction": "z-",
+        "blade_boundary_edges": 4,
+        "support_boundary_edges": 53
+      },
+      {
+        "interface_id": "IF-02",
+        "label": "Shroud",
+        "segment_count": 0,
+        "segments": [],
+        "trim_direction": "z+",
+        "blade_boundary_edges": 4,
+        "support_boundary_edges": 53
+      }
+    ],
+    "trim_only": true,
+    "blade_face_count": 4,
+    "support_face_count": 34,
+    "guide_preview_items": [
+      {
+        "shape": 

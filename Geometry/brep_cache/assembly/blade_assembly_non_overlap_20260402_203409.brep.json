@@ -1,0 +1,79 @@
+{
+  "transition_type": "surface_blend_transition",
+  "radius": 9.0,
+  "tolerance": 0.0001,
+  "meta": {
+    "pipeline": "surface_blend_sequential_blade_shell_state",
+    "shape_kind": "solid",
+    "radius": 9.0,
+    "tolerance": 0.0001,
+    "use_energy_patch": true,
+    "energy_guides_only_mode": false,
+    "arc_guide_patch_mode": true,
+    "interface_count": 2,
+    "interfaces": [
+      {
+        "interface_id": "IF-01",
+        "label": "Root",
+        "segment_count": 4,
+        "segments": [
+          {
+            "segment": "PS",
+            "root_continuity": "arc_guided_thru_sections",
+            "blade_continuity": "G2",
+            "guide_continuity": "C0"
+          },
+          {
+            "segment": "LE",
+            "root_continuity": "arc_guided_thru_sections",
+            "blade_continuity": "G2",
+            "guide_continuity": "C0"
+          },
+          {
+            "segment": "SS",
+            "root_continuity": "arc_guided_thru_sections",
+            "blade_continuity": "G2",
+            "guide_continuity": "C0"
+          },
+          {
+            "segment": "TE",
+            "root_continuity": "arc_guided_thru_sections",
+            "blade_continuity": "G2",
+            "guide_continuity": "C0"
+          }
+        ]
+      },
+      {
+        "interface_id": "IF-02",
+        "label": "Shroud",
+        "segment_count": 4,
+        "segments": [
+          {
+            "segment": "PS",
+            "root_continuity": "arc_guided_thru_sections",
+            "blade_continuity": "G2",
+            "guide_continuity": "C0"
+          },
+          {
+            "segment": "LE",
+            "root_continuity": "arc_guided_thru_sections",
+            "blade_continuity": "G2",
+            "guide_continuity": "C0"
+          },
+          {
+            "segment": "SS",
+            "root_continuity": "arc_guided_thru_sections",
+            "blade_continuity": "G2",
+            "guide_continuity": "C0"
+          },
+          {
+            "segment": "TE",
+            "root_continuity": "arc_guided_thru_sections",
+            "blade_continuity": "G2",
+            "guide_continuity": "C0"
+          }
+        ]
+      }
+    ]
+  }
+}

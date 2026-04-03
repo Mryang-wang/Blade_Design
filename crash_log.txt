@@ -1,0 +1,10 @@
+CRASH LOG
+============================================================
+Traceback (most recent call last):
+  File "C:\Users\FJC\Desktop\Blade_Design (2)\debug_run.py", line 21, in <module>
+    from blade_gui_app import BladeDesignerApp, run
+  File "C:\Users\FJC\Desktop\Blade_Design (2)\blade_gui_app.py", line 26, in <module>
+    from blade_gui_core import CoreMixin
+  File "C:\Users\FJC\Desktop\Blade_Design (2)\blade_gui_core.py", line 6, in <module>
+    from OCC.Core.Quantity import Quantity_Color, Quantity_TOC_RGB
+ModuleNotFoundError: No module named 'OCC'

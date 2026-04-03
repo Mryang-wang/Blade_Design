@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-04-03T09:51:20.519714",
+  "assembly_info": {
+    "blade_brep_source": "c:\\Users\\FJC\\Desktop\\Blade_Design 2026032402\\Geometry\\brep_cache\\blade_body\\blade_body_20260401_173217.brep",
+    "root_brep_source": "c:\\Users\\FJC\\Desktop\\Blade_Design 2026032402\\Geometry\\brep_cache\\root_shroud\\blade_root_shroud_20260401_173326.brep",
+    "pipeline": "shell_first_compound_preview",
+    "preview_mode": "shell_first_compound_preview",
+    "tolerance": 0.0001,
+    "part_count": 3,
+    "combined_solid_count": 0
+  },
+  "blade_design": {
+    "spacing": 15.0,
+    "stagger_index_a": 2,
+    "stagger_angle_a": 0.0,
+    "stagger_index_b": 9,
+    "stagger_angle_b": 0.0,
+    "axis_dist_a": 500.0,
+    "handedness": "right",
+    "excel_path": "C:/Users/FJC/Desktop/Blade_Design 2026032402/2.xlsx",
+    "_pipeline": "structured_blade_shell",
+    "_structured": {
+      "name": "ui_structured_blade",
+      "section_count": 11,
+      "section_ids": [
+        "AA-AA",
+        "AB-AB",
+        "AC-AC",
+        "AD-AD",
+        "AE-AE",
+        "AF-AF",
+        "AG-AG",
+        "AH-AH",
+        "AJ-AJ",
+        "AK-AK",
+        "AL-AL"
+      ],
+      "station_z": [
+        485.0,
+        500.0,
+        515.0,
+        530.0,
+        545.0,
+        560.0,
+        575.0,
+        590.0,
+        605.0,
+        620.0,
+        635.0
+      ],
+      "face_count": 4,
+      "edge_count": 12,
+      "patch_roles": [
+        "LE",
+        "PS",
+        "SS",
+        "TE"
+      ],
+      "feature_curve_ids": [
+        "edge.root.le",
+        "edge.root.ps",
+        "edge.root.ss",
+        "edge.root.te",
+        "edge.span.ps_le",
+        "edge.span.ps_te",
+        "edge.span.ss_le",
+        "edge.span.ss_te",
+        "edge.tip.le",
+        "edge.tip.ps",
+        "edge.tip.ss",
+        "edge.tip.te"
+      ],
+      "metadata": {
+        "source": "BladeSurfaceBuilder",
+        "exact_grid": false,
+        "section_sample_count": 64,
+        "arc_sample_count": 18
+      }
+    }
+  },
+  "root_design": {
+    "w_top": 28.0,
+    "w_shoulder": 32.0,
+    "w_neck": 18.0,
+    "w_base": 32.0,
+    "h_base_top": 16.0,
+    "h_neck_len": 19.0,
+    "h_shoulder_top_r": 49.3,
+    "h_shoulder_top_l": 40.0,
+    "h_total_r": 56.35,
+    "h_total_l": 53.56,
+    "chamfer_size": 6.3,
+    "r_fillet": 2.0,
+    "install_angle": 26.0,
+    "root_radius": 433.7,
+    "blade_count": 60.0,
+    "center_distance": 40.0,
+    "has_shroud": true,
+    "shroud_width": 32.0,
+    "shroud_top_height": 207.3,
+    "shroud_height_r": 198.93,
+    "shroud_height_l": 193.66,
+    "_pipeline": "root_production_shell_with_structured_support",
+    "_structured": {
+      "name": "root_support_model",
+      "face_count": 12,
+      "edge_count": 24,
+      "support_face_roles": [
+        "root.base",
+        "root.interface",
+        "shroud.cap",
+        "shroud.interface"
+      ],
+      "feature_curve_ids": [
+        "edge.root.base.left",
+        "edge.root.base.right",
+        "edge.root.base.xmax",
+        "edge.root.base.xmin",
+        "edge.root.interface.left",
+        "edge.root.interface.right",
+        "edge.root.interface.xmax",
+        "edge.root.interface.xmin",
+        "edge.root.skin.xmax.left",
+        "edge.root.skin.xmax.right",
+        "edge.root.skin.xmin.left",
+        "edge.root.skin.xmin.right",
+        "edge.shroud.cap.left",
+        "edge.shroud.cap.right",
+        "edge.shroud.cap.xmax",
+        "edge.shroud.cap.xmin",
+        "edge.shroud.interface.left",
+        "edge.shroud.interface.right",
+        "edge.shroud.interface.xmax",
+        "edge.shroud.interface.xmin",
+        "edge.shroud.skin.xmax.left",
+        "edge.shroud.skin.xmax.right",
+        "edge.shroud.skin.xmin.left",
+        "edge.shroud.skin.xmin.right"
+      ],
+      "metadata": {
+        "install_angle": 26.0,
+        "root_radius": 433.7,
+        "translation_offset": 32.19627858294622,
+        "x_bounds": [
+          -47.80372141705378,
+          112.19627858294622
+        ]
+      }
+    }
+  }
+}
